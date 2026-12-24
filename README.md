@@ -3,20 +3,7 @@
   <img src="assets/terminal.svg" width="100%" alt="boyboxx terminal">
 </p>
 
-```bash
-$ ls ./projects
-```
-
-```text
-CubeBoot/       Bootloader
-ChilliBrowser/  Web browser
-LibreNote/      Minimal text editor for Windows
-Zafiro-theme/   Visual Studio Code theme
-```
-
-```bash
-$ github-languages --all
-```
+## Languages
 
 <p align="center">
   <a href="https://github.com/boyboxx?tab=repositories">
@@ -24,7 +11,4 @@ $ github-languages --all
   </a>
 </p>
 
-```bash
-$ _
-```
 
