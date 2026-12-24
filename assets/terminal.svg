@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+  <rect width="900" height="190" rx="12" fill="#101312"/>
+  <rect x="1" y="1" width="898" height="188" rx="11" fill="none" stroke="#303936"/>
+  <path d="M12 1 H888 Q899 1 899 12 V42 H1 V12 Q1 1 12 1" fill="#191f1c"/>
+  <circle cx="24" cy="22" r="6" fill="#ef6a60"/>
+  <circle cx="44" cy="22" r="6" fill="#e8bd4e"/>
+  <circle cx="64" cy="22" r="6" fill="#64bd79"/>
+  <text x="450" y="26" text-anchor="middle" fill="#84958b" font-family="monospace" font-size="12">boyboxx — ~/profile</text>
+  <text x="26" y="91" fill="#83c995" font-family="monospace" font-size="15">$ whoami</text>
+  <text x="26" y="121" fill="#e0e9e2" font-family="monospace" font-size="17">boyboxx</text>
+  <text x="26" y="158" fill="#83c995" font-family="monospace" font-size="15">$ <tspan fill="#e0e9e2">_</tspan></text>
+</svg>
